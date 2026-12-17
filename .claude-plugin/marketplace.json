@@ -1,0 +1,6 @@
+{
+  "name": "headroom",
+  "description": "Headroom: context and usage-limit gauges for Claude Code",
+  "owner": { "name": "Ruben Puerta" },
+  "plugins": [{ "name": "headroom", "source": "./" }]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "headroom",
+  "version": "0.3.0",
+  "description": "Gauges above the prompt for how much room you have left: context fill, 5-hour usage by model and weekly usage, with alerts",
+  "author": { "name": "Ruben Puerta" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,50 @@
+name: Bug report
+description: Something Headroom shows or does is wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! For a **security** problem, please use the Security tab's **Report a vulnerability** instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: The steps that lead to it, as far as you know them.
+      placeholder: |
+        1. Open Claude Code with Headroom enabled
+        2. ...
+  - type: input
+    id: claude-version
+    attributes:
+      label: Claude Code version
+      description: The output of `claude --version`.
+    validations:
+      required: true
+  - type: input
+    id: headroom-version
+    attributes:
+      label: Headroom version
+      description: Shown by `claude plugin list`.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did you see it?
+      multiple: true
+      options:
+        - Terminal
+        - Desktop app
+        - IDE extension
+        - Mobile
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or copied text of the bars
+      description: Optional, but it helps a lot. Please leave out anything private.
